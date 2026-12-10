@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-05T19:57:31+00:00",
+  "generated_at": "2026-12-10T03:00:06+00:00",
   "counts": {
-    "total": 179,
+    "total": 180,
     "by_regulator": {
-      "SEBI": 112,
+      "SEBI": 113,
       "IFSCA": 67
     },
     "by_doc_type": {
+      "Order": 4,
       "Circular": 81,
       "Master Circular": 2,
       "Other": 3,
       "Regulation": 3,
-      "Order": 3,
       "Press Release": 34,
       "Consultation Paper": 44,
       "Report": 1,
@@ -22,23 +22,43 @@
   },
   "date_range": {
     "earliest": "1996-02-13",
-    "latest": "2026-11-05"
+    "latest": "2026-12-04"
   },
   "sources": {
     "ok": [
       "SEBI RSS feed",
-      "SEBI AIF category listing",
-      "SEBI Circulars",
-      "SEBI Consultation Papers",
-      "SEBI Press Releases",
       "IFSCA Circulars",
       "IFSCA Notifications",
       "IFSCA Consultation Papers",
       "IFSCA Press Releases"
     ],
-    "failed": []
+    "failed": [
+      "SEBI AIF category listing",
+      "SEBI Circulars",
+      "SEBI Consultation Papers",
+      "SEBI Press Releases"
+    ]
   },
   "items": [
+    {
+      "id": "2cbc67869754d6e8",
+      "title": "SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund",
+      "date": "2026-12-04",
+      "date_display": "04 Dec 2026",
+      "regulator": "SEBI",
+      "doc_type": "Order",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html",
+      "source_page": "https://www.sebi.gov.in/sebirss.xml",
+      "source_name": "SEBI RSS feed",
+      "matched_keywords": [
+        "venture capital fund"
+      ],
+      "first_seen": "2026-12-10T02:59:54+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
+      "summary": "SEBI has disposed of enforcement proceedings against Karnataka Information Technology Venture Capital Fund, its asset management company, and its trustee for delaying the winding up of a fund scheme by one year and nine months beyond the maximum permissible tenure under the VCF Regulations. The parties jointly and severally paid a settlement amount of ₹10,87,500 on July 22, 2026, in response to a summary settlement notice issued under the SEBI (Settlement Proceedings) Regulations, 2018. The settlement order comes into effect immediately on December 4, 2026, under the framework of the newly enacted SEBI (Settlement of Administrative and Civil Proceedings) Regulations, 2026.",
+      "summary_model": "gemini/gemini-3.5-flash-lite",
+      "summary_at": "2026-12-10T03:00:01+00:00"
+    },
     {
       "id": "634ba95b0a01ee8e",
       "title": "Review of the framework for Accredited Investors",
@@ -170,7 +190,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d045999e77c6f&fileName=Circular_KMP_Course_Timeline_Extension_290926_20260929_0404.pdf",
       "first_seen": "2026-09-29T12:36:05+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has extended the deadline to December 31, 2026, for Key Managerial Personnel and employees of Fund Management Entities to successfully complete the mandatory certification courses specified under the IFSCA (Fund Management) Regulations, 2025. This extension applies to all Fund Management Entities operating within IFSCs who must ensure their relevant staff clear either the ICSI or ICAI designated regulatory framework courses. All other terms and conditions outlined in the original circulars issued on April 1, 2026, and August 10, 2026, remain unchanged with immediate effect.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-29T12:36:10+00:00"
@@ -211,7 +231,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d045999ddb93a&fileName=Press_Release_for_circular_on_framework_on_differential_distribution_20260925_0825.pdf",
       "first_seen": "2026-09-25T18:29:13+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA issued a circular on September 25, 2026, permitting Venture Capital Schemes and Restricted Schemes to issue multiple classes of units with differential distribution rights—allowing junior units to absorb lower returns or higher losses—and to accept grants up to a minority of the fund corpus for ESG-aligned schemes targeting UN Sustainable Development Goals. The framework applies to Venture Capital Schemes and Restricted Schemes under the IFSCA (Fund Management) Regulations, 2025, and mandates a minimum investment threshold of USD 1 million for Accredited Investors and USD 2 million for other investors holding subordinate units, alongside heightened disclosure requirements such as distribution waterfall illustrations and independent NAV valuations per class. The document does not specify a separate effective date or compliance timeline beyond the issuance date of September 25, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-25T18:29:32+00:00"
@@ -233,7 +253,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d045999d9838b&fileName=Regulatory_Framework_for_Differential_Distribution_final_20260925_0214.pdf",
       "first_seen": "2026-10-09T18:32:53+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has introduced a regulatory framework permitting Fund Management Entities in IFSCs to issue multiple classes of units with differential distribution rights for Venture Capital and Restricted Schemes to facilitate blended finance and ESG fund structures. Under this framework, junior or subordinate unit holders can absorb disproportionate portfolio losses or accept lower or zero financial returns, and eligible ESG schemes are permitted to accept grants up to 49 percent of their corpus, subject to specific investor ticket size thresholds starting at USD 1 million for accredited investors. This circular takes effect immediately upon its issuance on September 25, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-10-09T18:32:58+00:00"
@@ -272,7 +292,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d045999b73cbe&fileName=Amendment_to_the_Circular_titled_Master_Circular_for_Distributors_in_the_IFSC_20260918_0438.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has amended its Master Circular for Distributors to formally designate the UAE, Singapore, Australia, and the European Union as permitted jurisdictions for distributing capital market products, subject to standard anti-money laundering exclusions. Additionally, the circular clarifies that the term \"jurisdiction\" refers strictly to where the product is domiciled rather than the location of its managing entity. These provisions apply to all Fund Management Entities and registered distributors within the IFSC and take effect immediately upon issuance on September 18, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:17+00:00"
@@ -312,7 +332,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d045999a68ce4&fileName=Amendments_to_the_International_Financial_Services_Centres_Authority__Fund_Management__Regulations__2025_20260916_0409.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has notified the Fund Management (Second Amendment) Regulations, 2026, which took effect on September 10, 2026, to ease compliance burdens and enhance investor protection for fund management entities operating in GIFT IFSC. The amendments apply to fund management entities, venture capital schemes, restricted schemes, and retail schemes by introducing relaxations such as extending the scheme annual report submission timeline to six months from the financial year-end, permitting higher FME capital contributions up to 25% for overseas-focused funds with Indian ultimate beneficial owners, and streamlining independent valuation and auditor appointment rules.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:25+00:00"
@@ -332,7 +352,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d0459999d2857&fileName=Circular_on_Extension_of_validity_of_expired_PPMs_20260911_0710.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has permitted Fund Management Entities (FMEs) to apply for an extension of expired placement memorandums for Venture Capital and Restricted Schemes, which previously required filing prior to expiry under the FM Regulations, 2025. Effective immediately from September 11, 2026, FMEs can secure six-month validity blocks—or multiple blocks for longer lapses—by paying a standard extension fee alongside a 50% late fee, provided no material changes are made to the scheme and the late fees are absorbed entirely by the FME without passing them to investors. Furthermore, these late filings remain subject to potential regulatory action for any unauthorized activities conducted during the expired period.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:28+00:00"
@@ -373,7 +393,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d0459995479f1&fileName=Consultation_Paper_on_Secondary_Listing_of_Exchange_Traded_Funds_in_IFSC_20260827_0708.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has released a consultation paper proposing amendments to Chapter VII of the Fund Management Regulations to permit fund managers regulated in India or foreign jurisdictions to secondary list their exchange-traded funds on recognised stock exchanges in the IFSC without needing to establish a local fund management entity. This framework applies to retail-regulated ETF managers and index-replicating ETFs that have been traded for at least 12 months, provided they appoint a local representative and meet investor protection standards. Public comments on these proposed changes must be submitted by September 17, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:37+00:00"
@@ -395,7 +415,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority requires all Fund Management Entities registered under the Fund Management Regulations, 2025 to maintain a publicly accessible website or dedicated webpage containing specified operational, statutory, and investor-related disclosures. The mandate applies differently based on registration categories, requiring Authorised and Non-Retail Registered FMEs to maintain either an independent site or a group webpage, while Retail Registered FMEs must maintain an independent official website with additional scheme-specific disclosures. All existing FMEs must comply and report their URL to the regulator by December 1, 2026, whereas entities registered on or after this circular's issuance must establish their online presence before commencing operations and report the URL within thirty days of registration.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:41+00:00"
@@ -454,7 +474,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7dda5164&fileName=Specification_of_Certification_Course_for_the_employees_of_FMEs_under_IFSCA__Fund_Management__Regulations__2025_20260810_0652.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has expanded the list of mandatory certification courses for employees of Fund Management Entities under the IFSCA (Fund Management) Regulations, 2025, by approving the \"Regulatory Framework for Fund Management in IFSC\" course offered by the Institute of Chartered Accountants of India alongside the previously notified ICSI course. Compliance is met upon successful completion of either specified certification course. This directive applies to all Fund Management Entities operating within IFSCs and comes into force immediately upon issuance on August 10, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:52:57+00:00"
@@ -474,7 +494,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7dd94dc2&fileName=Implementation_Circular___Clarification_10_08_2026_20260810_0540.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA has clarified that its May 12, 2026 circular regarding implementation services for investment advisers does not apply to Fund Management Entities (FMEs) that provide advisory services. This exemption covers FMEs offering advisory services as part of their Portfolio Management Services pursuant to regulation 80 of the IFSCA (Fund Management) Regulations, 2025. The circular took effect immediately upon its issuance on August 10, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:53:00+00:00"
@@ -516,7 +536,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=29709e474fe6b066fc0cb19f7d84ce5e&fileName=Draft_IDEA_Fund_Scheme_20260723_0250.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has proposed the draft IFSC Depositor Education and Awareness Fund Scheme, 2026, which mandates Banking Units operating within the IFSC to transfer all customer deposits and credit balances remaining unclaimed or inoperative for ten years or more to a centralized IDEA Fund. The framework requires these institutions to calculate and remit cumulative balances, along with accrued interest, on the last working day of the month following the scheme's commencement or the date the amounts become due, while also establishing mechanisms for handling depositor claims, reimbursements, and fund governance. Stakeholders and the public must submit their comments and suggestions on this draft proposal by August 12, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:53:09+00:00"
@@ -594,7 +614,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=91427247c5628a865846d173bc3223be&fileName=Circular_on__implementation_services_by_Investment_Adviser_20260512_0723.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This IFSCA circular clarifies and operationalizes the execution channels through which Investment Advisers in the IFSC can provide implementation services to their advisory clients for executing investment advice. Specifically, advisers must route transactions via Global Access Providers or Introducing Brokers for foreign-listed products, exchange members for IFSC-listed products, and regulated platforms or asset management companies for unlisted products. Issued under the CMI Regulations, 2025, the framework takes effect immediately as of May 12, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:53:43+00:00"
@@ -676,7 +696,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d575554ec59b09e7fde503d3a8d33f60&fileName=Press_Release_FIF_1_20260420_0105.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has granted its inaugural registration to a foreign Family Investment Fund under the Fund Management Regulations of 2025, marking a significant milestone for private wealth structuring in the GIFT International Financial Services Centre. This regulatory milestone applies to international family offices seeking to establish compliant fund structures for managing global and India-focused portfolios from the GIFT IFSC. The press release does not specify any operational deadlines, compliance timelines, or transition dates.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:04+00:00"
@@ -696,7 +716,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d575554ec59b09e7fde503d3a8bb71ec&fileName=Governance_and_oversight_of_Schemes_in_IFSC___Segregation_of_the_role_of_Fiduciaries__20260410_0759.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority prohibits Fund Management Entities from appointing a scheme's fiduciary—or its associates—to simultaneously provide fund administration, valuation, audit, or lending and financing services to that same scheme. Applicable to all Fund Management Entities operating in IFSCs, the mandate takes immediate effect on April 10, 2026, with an established compliance deadline of September 30, 2026, for existing schemes already on record or filed with the regulator.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:09+00:00"
@@ -717,7 +737,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d575554ec59b09e7fde503d3a895a672&fileName=Circular_on_Specification_of_Certification_Course_for_KMPs___Employees_20260401_0543.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has mandated that Key Managerial Personnel and employees handling core fund management functions within Fund Management Entities must complete the specified certification course titled \"Regulatory Framework for Fund Management in IFSC: AIFs and Retail Schemes\" offered by The Institute of Company Secretaries of India. This compliance requirement applies to all regulated Fund Management Entities operating in the IFSC, with a strict completion deadline of September 30, 2026. Additionally, the circular strongly encourages support staff, trustees, intermediaries, and fund administrators in the GIFT-IFSC ecosystem to voluntarily undertake the course, while placing direct responsibility on the entity and its controllers to ensure timely adherence.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:11+00:00"
@@ -737,7 +757,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d575554ec59b09e7fde503d3a895927a&fileName=Amendment_to_Circular_on_Appointment_and_Change_of_KMP_by_an_FME_20260401_0541.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has omitted Paragraph 4 of its earlier circular dated February 20, 2025, thereby removing specific provisions related to the appointment and change of Key Managerial Personnel. This amendment applies directly to all Fund Management Entities operating within International Financial Services Centres. The directive comes into force with immediate effect from April 1, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:14+00:00"
@@ -776,7 +796,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA circular establishes a comprehensive fee structure effective March 2, 2026, categorizing charges into application, registration, recurring (flat and conditional), activity-based, processing fees, and penalties for delays or non-submission of reports. It applies to all current and prospective regulated entities, applicants, and persons seeking informal guidance within International Financial Services Centres. The framework mandates specific payment deadlines, such as settling flat recurring fees annually by April 30 and conditional fees through a two-installment advance and balance system, while detailing rules for pro-rata calculations and non-refundable fees.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:30+00:00"
@@ -796,7 +816,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=36ff47aaeb9222f627d166fe86beb803&fileName=PRESS_RELEASE__IFSCA__Pension_Fund__Regulations__2026_20260212_0840.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA approved the draft Pension Fund Regulations, 2026 on February 9, 2026, establishing a regulatory framework for Pension Fund Managers to offer voluntary global retirement products and healthcare benefit options to individuals aged 18 and above. The framework applies to registered Pension Fund Managers operating within the IFSC and mandates compliance with minimum net worth requirements, board oversight, and risk management standards. The official notification containing effective dates and detailed timelines will be released in due course.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:33+00:00"
@@ -875,7 +895,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=36ff47aaeb9222f627d166fe866cdd07&fileName=Final_circular_on_Extension_of_the_PPM_27012026_20260127_0615.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has introduced a three-month one-time window allowing Fund Management Entities to extend expired or soon-to-expire Placement Memorandums for Venture Capital Schemes and Restricted Schemes. Applicable to funds registered under the IFSCA (Fund Management) Regulations, 2025, the framework provides an additional six-month validity period upon re-filing the document without material strategy changes and paying half the standard fresh filing fee. For open-ended Restricted Schemes that commenced investments after raising USD 1 million but failed to reach the USD 3 million minimum corpus within the initial period, the extension is backdated to the original PPM expiration date.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:50+00:00"
@@ -897,7 +917,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=36ff47aaeb9222f627d166fe8643b3cc&fileName=Procedure_and_clarification_on_filing_of_scheme_application_under_Third_Party_Fund_Management_Arrangement_20260116_0557.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has established a standardized application procedure and documentary requirements for Registered Fund Management Entities launching schemes under Third-Party Fund Management Arrangements pursuant to the IFSCA (Fund Management) Regulations, 2025. In addition to following existing scheme filing formats from April 2024, applicants must submit extensive disclosures regarding the third-party fund manager, including home jurisdiction registration, ultimate beneficial ownership charts, historical investment track records, compliance declarations, and operational arrangements via the IFSCA Single Window IT System. This circular takes effect immediately upon issuance on January 16, 2026.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:54:53+00:00"
@@ -974,7 +994,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a91612909&fileName=Consultation_Paper_on_Implementation_Services_by_Investment_Advisers_in_IFSC_13112025_20251113_0549.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has released a consultation paper proposing a formal operational framework for Investment Advisers registered under the CMI Regulations, 2025, to provide optional implementation services to their advisory clients through designated broker-dealers, Global Access Providers, or regulated foreign platforms and asset managers. This regulatory proposal applies directly to all Investment Advisers operating within the IFSC. Stakeholders and the public are invited to submit their feedback on the draft circular via email in the specified format by December 3, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:55:15+00:00"
@@ -1013,7 +1033,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a9142085a&fileName=PRESS_RELEASE__Consultation_Paper_on_the_proposed_IFSCA__Pension_Fund__Regulations__2025_20251104_0346.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has released a consultation paper introducing the draft IFSCA (Pension Fund) Regulations, 2025, to establish a framework for launching forex pension schemes from the GIFT-IFSC. These proposed rules apply to market participants, stakeholders, and pension product providers targeting non-resident Indians, persons of Indian origin, and foreign expatriates. Comments and suggestions on the consultation paper must be submitted to the regulator by November 25, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:55:24+00:00"
@@ -1033,7 +1053,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a914203d5&fileName=CONSULTATION_PAPER_ON_THE_PROPOSED_IFSCA__PENSION_FUND__REGULATIONS__2025_20251104_0342.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has published a consultation paper proposing the Pension Fund Regulations, 2025, which require entities wishing to act as Pension Fund Managers (PFMs) to obtain a certificate of registration, maintain a minimum net worth of USD 1 million, and meet a 10-year experience requirement in managing pension, retail, or insurance funds. These draft regulations apply to PFMs, voluntary pension schemes targeting Non-Resident Indians and foreign citizens, subscribers, and associated ecosystem entities such as custodians, trustees, and annuity service providers. Stakeholders and the general public are invited to submit their comments and suggestions on these proposed regulations via email in MS Word or MS Excel format by November 25, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:55:29+00:00"
@@ -1055,7 +1075,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a911dd81a&fileName=Press_Release_on_BF_Consultation_Paper_23102025_1__20251024_1133.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "IFSCA has released a consultation paper proposing a regulatory framework to permit differential distribution mechanisms in Restricted Schemes and Venture Capital Schemes, aimed at facilitating blended finance structures and mobilizing sustainable capital. The proposed flexibility applies to Fund Management Entities (FMEs) operating within GIFT IFSC that manage such schemes. Stakeholders and market participants are invited to submit their comments and feedback on the proposed framework to the regulator on or before November 11, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-23T19:55:31+00:00"
@@ -1077,7 +1097,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a911a428e&fileName=Final_Consultation_Paper_on_Differential_Distribution_under_FM_Regulation_22102025_Final_20251022_0121.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This IFSCA consultation paper proposes amending the Fund Management Regulations, 2025 to permit differential distribution and multiple unit classes for Venture Capital Schemes and Restricted Schemes in GIFT-IFSC, specifically to enable blended finance structures. The framework targets Fund Management Entities (FMEs) operating in the IFSC, along with domestic and foreign investors, and seeks public comments without specifying a response deadline in the provided text. To mitigate associated risks such as loan ever-greening, valuation complexities, and mis-selling, the framework contemplates strict prohibitions on investee companies discharging liabilities toward fund investors, alongside mandates for independent valuations and clear Placement Memorandum disclosures.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:34:11+00:00"
@@ -1098,7 +1118,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=47a297ad49aaae8fa365313a9112b05b&fileName=Consultation_Paper_on_Amendments_to_IFSCA__Fund_Management__Regulations__2025_20251017_1119.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This consultation paper proposes amendments to the IFSCA (Fund Management) Regulations, 2025 to improve ease of doing business, add investor safeguards, and clarify regulatory provisions based on industry feedback. It applies to Fund Management Entities (FMEs) operating within the Gujarat International Finance Tec-City (GIFT-IFSC) and market participants managing venture capital, restricted, or retail schemes. Public comments and suggestions on the proposed amendments must be submitted via email to the designated IFSCA officials by November 6, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:34:13+00:00"
@@ -1199,7 +1219,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed02201bc1138&fileName=Fee_structure_applicable_for_Third_Party_Fund_Management_Services_20250908_0630.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has introduced a specific fee framework for Fund Management Entities offering third-party fund management services under the IFSCA (Fund Management) Regulations, 2025, requiring registered non-retail and retail entities to pay a USD 2,500 application fee alongside a USD 7,500 authorization fee. Additionally, these entities must pay a conditional annual recurring fee of USD 2,000 for each supported third-party fund manager every April starting the financial year following contract execution, which is separate from the flat USD 2,000 recurring fee established in the April 8, 2025 circular.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:34:43+00:00"
@@ -1262,7 +1282,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed022016f9fa2&fileName=Fund_Management_ecosystem_at_GIFT_IFSC_records_robust_growth_amid_IFSCA%E2%80%99s_progressive_regulatory_reforms_20250807_0623.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority highlights the robust growth of the GIFT-IFSC fund management ecosystem following the rollout of the comprehensive IFSCA (Fund Management) Regulations, 2025 on February 19, 2025, alongside progressive policy measures like third-party fund management services and SPV co-investments. These regulatory frameworks apply to Fund Management Entities (FMEs), global and domestic fund managers, and international investors operating within the GIFT-IFSC. While the press release does not impose new forward-looking compliance deadlines, it underscores ongoing supervisory mechanisms, including quarterly off-site reporting and on-site inspections for registered entities, which collectively account for 177 FMEs and 272 schemes managing cumulative commitments of USD 22.11 billion as of June 30, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:34:59+00:00"
@@ -1282,7 +1302,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed02201682306&fileName=Master_Circular_for_Investment_Advisers_in_the_IFSC_20250805_0226.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA Master Circular for Investment Advisers, effective from August 5, 2025, sets out comprehensive regulatory requirements under the Capital Market Intermediaries Regulations, 2025, mandating that all applications, regulatory approvals, and fee payments be processed exclusively through the Single Window IT System. It applies to all current and prospective Investment Advisers operating within the IFSC, requiring them to maintain perpetual registration alongside valid SEZ Letters of Approval, while restricting investment advice provided to resident Indians exclusively to investments within the IFSC. Additionally, applicants must remit application fees immediately upon submission and pay applicable registration fees within 15 days of receiving an in-principle approval intimation.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:02+00:00"
@@ -1302,7 +1322,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed02201680805&fileName=Master_Circular_for_Distributors_in_the_IFSC_20250805_0224.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA has issued a master circular establishing the comprehensive regulatory framework for capital market distributors operating in the International Financial Services Centre under the CMI Regulations, 2025, which took effect on August 5, 2025. This framework mandates registration through the Single Window IT System, outlines a simplified application process for existing IFSC-licensed entities, and specifies governance standards, fee payment protocols in USD or INR, and perpetual validity unless revoked. The guidelines apply to all entities seeking or holding distributor status and Fund Management Entities in the IFSC, requiring applicants granted in-principle approval to pay registration fees within 15 days of intimation.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:05+00:00"
@@ -1323,7 +1343,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=21626bde60601ef44a0ed0220138e431&fileName=Regulatory_action_s__against_certain_Fund_Management_Entities_for_non_compliance_with_IFSCA__Fund_Management__Regulations__2025_20250718_0112.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has initiated enforcement proceedings against nine Fund Management Entities in GIFT IFSC for failing to maintain operational offices and ensure the physical presence of Key Management Personnel. These actions stem from surprise regulatory inspections that uncovered closed premises and absent leadership during business hours, violating specific physical presence and infrastructure mandates under the IFSCA (Fund Management) Regulations, 2025. All regulated fund managers are now formally cautioned to strictly maintain functional local offices and ensure their designated leadership is based out of the IFSC in accordance with these rules.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:07+00:00"
@@ -1343,7 +1363,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=f4ac1b5b4a9f69ca6f378d84bb48d371&fileName=Amendatory_Circular_Operations_of_the_FCA_of_RIs_opened_under_LRS_20250623_0457.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has amended its operational guidelines for Foreign Currency Accounts (FCAs) held by Indian resident individuals under the Liberalised Remittance Scheme (LRS) with immediate effect from June 23, 2025. Under the revised norms, IFSC Banking Units (IBUs) must now obtain specific declarations from resident individuals confirming that funds spent on financial products or services in the IFSC—as well as any outward remittances from these FCAs—align with the original purpose declared during LRS remittance or are otherwise permitted under the scheme.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:10+00:00"
@@ -1385,7 +1405,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=f4ac1b5b4a9f69ca6f378d84bb20c802&fileName=extension_of_timeline_for_appointment_of_custodian_under_regulation_132_of_the_ifsca_fund_management_regulations_202525052025100420_20250610_1210.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA has granted an additional six-month window—expiring on November 24, 2025—for Fund Management Entities (FMEs) in IFSCs to appoint independent custodians based in the IFSC under Regulation 132 of the FM Regulations, 2025. This extension applies to specific schemes taken on record after February 19, 2025, or those approved prior to that date but lacking a custodian agreement as of February 19, 2025. During this interim period, FMEs may utilise custodians regulated in India or foreign jurisdictions while ensuring full compliance by the end of the extended deadline.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:17+00:00"
@@ -1406,7 +1426,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=f4ac1b5b4a9f69ca6f378d84bb20ae89&fileName=framework_to_facilitate_co_investment_by_venture_capital_scheme_and_restricted_scheme_circular21052025101801_20250610_1200.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This IFSCA circular establishes a regulatory framework enabling Venture Capital Schemes and Restricted Schemes managed by Fund Management Entities in IFSCs to co-invest via Special Purpose Vehicles with optional leverage. It applies to all Fund Management Entities operating operational Venture Capital or Restricted Schemes in the IFSCs. The framework comes into force immediately with effect from May 21, 2025, requiring the filing of a detailed term sheet and declaration within 45 days of making an investment.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:20+00:00"
@@ -1426,7 +1446,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=f4ac1b5b4a9f69ca6f378d84bb20b6e4&fileName=framework_to_facilitate_co_investment_by_existing_schemes_at_gift_ifsc_press_release21052025104356_20250610_1202.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has operationalised a framework under the Fund Management Regulations, 2025, enabling existing venture capital and restricted schemes to set up special schemes—or Co-Investment Vehicles (CIVs)—via Special Purpose Vehicles to facilitate leveraged or unleveraged co-investments. This mechanism applies to registered Fund Management Entities operating within the GIFT IFSC. Under the new compliance timeline, these special schemes are permitted to execute investments immediately before notifying the Authority, provided the relevant term sheet is filed within 45 days from the investment date.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:23+00:00"
@@ -1485,7 +1505,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3191bae&fileName=clarification-on-the-fee-circular_23apr2025-1-23042025053448.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has issued a circular modifying its fee framework for regulated entities in IFSCs, introducing specific charges for fund scheme document modifications (USD 500) and changes to key managerial personnel or directors (USD 250), alongside various operational clarifications for payment service providers, finance companies, and stock exchanges. This directive applies to all regulated entities, applicants, and persons seeking informal guidance within the IFSC, mandating that the revised fee structure governs all dues for the 2025-26 financial year regardless of payment date. Affected entities must remit any applicable fees or resulting differential amounts by May 10, 2025, or the standard due date specified in the original fee circular, whichever falls later.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:45+00:00"
@@ -1506,7 +1526,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f318ca97&fileName=transition-to-ifsca-fund-management-regulations-202508042025093121.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This circular applies to all Fund Management Entities operating in International Financial Services Centres and outlines transition norms following the repeal of the FM Regulations, 2022 by the FM Regulations, 2025, which notably extend Private Placement Memorandum validity to 12 months and lower the minimum corpus threshold for Venture Capital and Restricted Schemes to USD 3 million. It grants a one-time compliance window allowing FMEs with PPMs that expired prior to February 19, 2025, to re-file their documents within 3 months of the circular date—subject to payment of 50 percent of the fresh filing fee and restrictions on material alterations—to secure an additional 6-month validity period, while also exempting processing fees for filings necessitated strictly by regulatory revisions. The circular takes effect immediately upon its issuance on April 8, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:48+00:00"
@@ -1526,7 +1546,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f318bf64&fileName=ifsca-fee-circular-08apr202508042025073502.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has issued a comprehensive fee structure governing application, licensing, recurring, activity-based, processing, and late fees for all regulated entities and applicants operating within the IFSC. The framework applies to all entities seeking or holding a registration, license, authorization, or recognition from the regulator, as well as persons utilizing the Informal Guidance Scheme. The circular takes effect immediately upon issuance on April 8, 2025, with specific recurring and conditional fees mandated annually by April 30 and late dues subject to a 0.75% monthly interest.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:51+00:00"
@@ -1547,7 +1567,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f31894a7&fileName=revision-in-reporting-formats-for-fund-management-entities-in-ifsc03042025071927.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has revised the periodic reporting formats for all Fund Management Entities operating in IFSCs to incorporate supervisory updates, guidance notes, retail scheme details, and alignment with the newly notified IFSCA (Fund Management) Regulations, 2025. This circular applies to all Fund Management Entities in IFSCs, which are required to file their quarterly reports using the updated formats now accessible on the regulator's website. The circular takes immediate effect from its issuance date of April 3, 2025, though no specific compliance deadline for the upcoming filing is mentioned in the text.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:54+00:00"
@@ -1587,7 +1607,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3184592&fileName=contribution-to-settlement-guarantee-fund-sgf-07032025074301.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has clarified that a clearing corporation's contributions to its Settlement Guarantee Fund qualify as part of its regulatory net worth, and that interest earned on cash contributions must accrue back to the fund for proportional attribution among contributors. Issued on March 7, 2025, this circular applies directly to all clearing corporations, stock exchanges, and clearing members operating within the International Financial Services Centres, though the text does not specify a separate effective date or compliance deadline.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:35:58+00:00"
@@ -1647,7 +1667,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f318179b&fileName=appointment-and-change-of-key-managerial-personnel-by-a-fund-management-entity20022025061756.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This circular establishes the procedural framework for Fund Management Entities operating within International Financial Services Centres to appoint or change Key Managerial Personnel under the IFSCA (Fund Management) Regulations, 2025. It mandates that FMEs submit a prescribed intimation format accompanied by applicable fees, following which the Authority will provide its comments within seven working days. Additionally, FMEs must report vacancies immediately and ensure that any vacant KMP position is filled by a candidate joining within a strict maximum window of six months from the date of the previous incumbent's relief.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:14+00:00"
@@ -1668,7 +1688,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3180cd4&fileName=press-release-notification-of-ifsca-fund-management-regulations-202519022025091920.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA (Fund Management) Regulations, 2025, which were notified on February 19, 2025, overhaul the 2022 framework to ease compliance and boost fund operations in GIFT IFSC by lowering non-retail and retail scheme minimum corpora to USD 3 million, reducing PMS investment thresholds to USD 75,000, and removing prior approval requirements for Key Managerial Personnel appointments and foreign branch openings. These regulations apply to Fund Management Entities, alternative investment funds, family investment funds, and portfolio managers operating within the IFSC. FMEs are provided a 12-month compliance window to meet specific custodian appointment requirements.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:17+00:00"
@@ -1726,7 +1746,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f317c9e7&fileName=circular-for-les-in-bullion-exchange04022025094237.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has permitted recognized Bullion Exchanges in the IFSC to implement Liquidity Enhancement Schemes (LES) aimed at improving activity in illiquid commodity derivatives. Effective immediately from February 4, 2025, this circular applies to Bullion Exchanges, Clearing Corporations, and bullion intermediaries operating within the IFSC, requiring exchanges to establish objective, transparent incentive frameworks capped at 25 percent of net profits, free reserves, net worth, or issued shares depending on operational milestones. Bullion Exchanges must comply by updating their internal bylaws and systems, establishing monitoring mechanisms to prevent wash trades, and submitting half-yearly review reports to the regulator.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:32+00:00"
@@ -1747,7 +1767,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5fd936&fileName=consultation-paper_spv-framework09012025022756.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has proposed a new regulatory framework to operationalize Special Purpose Vehicles under the IFSCA (Fund Management) Regulations, 2022, enabling fund management entities to facilitate co-investments, secure leverage, or ringfence assets in single portfolio companies through a controlling scheme holding at least 50 percent equity. This consultation paper applies to registered fund management entities operating in IFSCs, their controlling schemes, and associated co-investors, with public comments invited until January 31, 2025.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:35+00:00"
@@ -1767,7 +1787,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f317980a&fileName=press-release-ig-scheme-pdf01012025070954.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has operationalized the Informal Guidance Scheme, 2024, starting January 1, 2025, to provide regulatory clarification to market participants. Regulated entities and stakeholders seeking guidance under this framework are required to use the specific application format available on the regulator's website.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:38+00:00"
@@ -1788,7 +1808,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3177cff&fileName=final-press-release_1-021122024061409.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The IFSCA has revised its Fund Management Regulations, effective following the December 19, 2024 board approval, to ease compliance and lower entry barriers for Fund Management Entities (FMEs), non-retail schemes, retail schemes, and portfolio management services operating in the IFSC. The updated framework applies to all registered FMEs, fund managers, and market participants offering venture capital, restricted, retail, and fund-of-funds schemes, as well as portfolio management services. Key timelines include a 12-month transition period for appointing local custodians in the IFSC and a 12-month window for open-ended schemes to achieve the reduced minimum corpus of USD 3 million after initial deployment begins at USD 1 million.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T00:36:41+00:00"
@@ -1884,7 +1904,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3175a49&fileName=press-release-ig-scheme02122024063819.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centre Authority has introduced the Informal Guidance Scheme, 2024, enabling eligible applicants to seek regulatory clarity through No-Action and Interpretative letters for a fee of USD 1000. This mechanism applies to existing IFSCA-regulated entities, prospective businesses planning transactions in financial products or services, and those intending to establish a Unit in an IFSC. The scheme becomes effective on January 1, 2025, with the relevant department mandated to issue guidance within 30 days and offering up to 90 days of confidential treatment upon request.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:33:12+00:00"
@@ -1984,7 +2004,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3164a5f&fileName=press-release_final27092024022301.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "To promote sustainable finance and establish GIFT IFSC as a global climate finance hub, the IFSCA has waived the fund filing fees for the first 10 Environmental, Social, and Governance (ESG) funds filed at the jurisdiction. This incentive applies to all Registered Fund Management Entities (FMEs) operating within GIFT IFSC. The press release dated September 27, 2024, does not specify a distinct application deadline or effective date, noting only that the waiver is available on a first-come basis for the initial 10 qualifying ESG fund filings, with one fund having already utilized the benefit.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:34:01+00:00"
@@ -2023,7 +2043,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5f4e1c&fileName=consultation-paper-on-the-ifsca-informal-guidance-scheme-202420082024050955.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (Informal Guidance) Scheme, 2024 introduces a formal mechanism allowing current entities, prospective IFSC unit applicants, and authorized persons to seek regulatory clarity through 'No-Action' or 'Interpretive' letters by paying a fee of USD 1,000. Under this framework, the relevant department must ordinarily dispose of complete applications within 30 days, while offering confidentiality for up to 90 days post-response. Stakeholders and the general public can submit comments and suggestions on this proposed consultation paper until September 10, 2024, with the scheme coming into operation immediately upon final notification.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:34:16+00:00"
@@ -2084,7 +2104,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5f41d7&fileName=consultation-paper-on-review-of-ifsca-fund-management-regulations-2022_publish17082024112122.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has proposed an amendment to the Fund Management Regulations, 2022, to introduce a new chapter enabling registered Fund Management Entities (FMEs) to offer third-party fund management services, commonly known as platform play. Under the proposed framework, FMEs managing such strategies must ensure operational independence, appoint distinct Principal and Compliance Officers for each strategy, provide prominent disclosures in offer documents, and mandate that any scheme reaching USD 10 million in assets under management migrates into a separate, independent FME. Stakeholders and the general public are invited to submit their comments and suggestions on these proposals via email to the designated IFSCA officials by August 26, 2024.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:34:41+00:00"
@@ -2105,7 +2125,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5f3689&fileName=consultation-paper-on-review-of-ifsca-fund-management-regulations-202205082024011219.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has published a consultation paper proposing amendments to the IFSCA (Fund Management) Regulations, 2022 to enhance ease of doing business, introduce regulatory safeguards, and clarify existing provisions for fund management entities and scheme structures in GIFT-IFSC. These proposals directly impact registered Fund Management Entities (FMEs), distributors, and market participants operating within the IFSC. Stakeholders and the public are required to submit their comments and suggestions to the designated IFSCA officials by August 26, 2024.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:34:45+00:00"
@@ -2161,7 +2181,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f31468ff&fileName=press-release-on-call-for-proposal-202429052024110015.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has launched its Call for Proposals - 2024 under its existing research grant framework to study the empirical impact of IFSCs on international financial services business from 2015 to 2024. This initiative invites interested entities to submit research proposals that will assist the regulator in policy formulation and impact assessment for GIFT IFSC. Eligible applicants must submit their proposals via email to the Division of Economic Policy and Analysis by the deadline of June 28, 2024.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:35:03+00:00"
@@ -2318,7 +2338,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f312a343&fileName=foreign-exchange-management-nondebt-instruments-amendment-rules-2024-24012024061058.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "Effective January 24, 2024, the Ministry of Finance amended the Foreign Exchange Management (Non-debt Instruments) Rules, 2019, to establish a framework enabling public Indian companies to directly list and issue ordinary shares on international exchanges located in permitted jurisdictions like GIFT-IFSC. The rules apply to unlisted and listed public Indian companies, their existing shareholders, and eligible foreign holders, subject to specific regulatory eligibility criteria, pricing mechanisms, and anti-money laundering compliance.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:35:59+00:00"
@@ -2458,7 +2478,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5e499c&fileName=consultation-paper-on-regulatory-framework-for-accredited-investors-in-ifsc23112023073837.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This IFSCA consultation paper proposes a formal regulatory framework for identifying, onboarding, and reviewing Accredited Investors in the International Financial Services Centre, setting specific financial thresholds such as an annual income of USD 200,000 or net assets of USD 1 million for individuals. It applies to regulated entities—including fund management entities and intermediaries—that accept or distribute products to such investors, requiring them to establish internal verification policies, maintain records for at least ten years, and secure written acknowledgments regarding reduced investor protections and voluntary consent. The document was published on November 23, 2023, for public comments and does not specify a final compliance deadline or effective date.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:41:51+00:00"
@@ -2479,7 +2499,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3117836&fileName=seeking-suggestions-towards-review-of-ifsca-fund-management-regulations-202210102023075943.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has invited public comments and recommendations from regulated entities and stakeholders to comprehensively review the IFSCA (Fund Management) Regulations, 2022, in line with Union Budget directives to ease compliance. Submissions must be emailed in MS Word or MS Excel format using a prescribed template to designated Authority officials by October 31, 2023.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:41:53+00:00"
@@ -2500,7 +2520,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f311684e&fileName=press-release-ifsca-constitutes-fund-management-advisory-committee-fmac-27092023084630.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (IFSCA) has established a standing Fund Management Advisory Committee, chaired by former RBI Deputy Governor N S Vishwanathan, to guide the growth, product innovation, and regulation of the fund management sector in IFSCs. Comprising industry leaders, legal and tax experts, and former regulators, the committee is tasked with formulating long-term development plans, benchmarking the IFSCA (Fund Management) Regulations, 2022 against global standards, and identifying potential market malpractices. The press release issued on September 27, 2023, does not specify any operational deadlines or direct compliance requirements for market participants.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:41:55+00:00"
@@ -2540,7 +2560,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3152e89&fileName=12-not-71-2023_list-of-securities-under-47-viiab-13062024083354.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The Central Board of Direct Taxes has amended Notification No. 16/2020 to include units of investment trusts, schemes, and exchange-traded funds (ETFs) launched under the International Financial Services Centres Authority (Fund Management) Regulations, 2022, within the scope of specified capital assets under section 47(viiab) of the Income-tax Act, 1961. This amendment applies to relevant entities and transactions involving these specific units in IFSC-domiciled funds. The notification comes into force immediately upon its publication in the Official Gazette on September 12, 2023.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:42:06+00:00"
@@ -2582,7 +2602,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3152238&fileName=11-not-49-2023_exemption-from-furnishing-return-roi13062024083213.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The Central Board of Direct Taxes amended Notification No. 55/2019 to expand the definition of an \"investment fund\" under Section 139(1C) of the Income-tax Act, 1961, ensuring that Category I and Category II funds regulated by the International Financial Services Centres Authority (IFSCA) under the IFSCA (Fund Management) Regulations, 2022 are now included alongside SEBI-regulated AIFs. This inclusion applies to investment funds established or incorporated in India as a trust, company, limited liability partnership, or body corporate. The notification came into force immediately upon its publication in the Official Gazette on July 14, 2023.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:42:15+00:00"
@@ -2602,7 +2622,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f315206b&fileName=10-ci-12_2023-taxability-of-income-earned-by-a-nr-investor13062024083103.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This Central Board of Direct Taxes circular updates earlier tax guidelines to incorporate the International Financial Services Centres Authority (Fund Management) Regulations, 2022, following amendments made by the Finance Act of 2023. Consequently, the tax pass-through regime under section 115UB of the Income-tax Act, 1961, now formally extends to Category I and Category II Alternative Investment Funds regulated by either SEBI or the IFSCA. The clarification takes effect immediately upon its issuance on July 12, 2023, and applies to non-resident investors routing offshore investments through these qualifying funds.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T06:42:20+00:00"
@@ -2743,7 +2763,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5d4b3b&fileName=consultation-paper-on-handling-of-client-funds-for-portfolio-management-services-in-ifsc15022023061012.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority has proposed amending Regulation 77(2) of the IFSCA (Fund Management) Regulations, 2022, to grant Fund Management Entities providing Portfolio Management Services greater flexibility in handling client funds. Under the proposed framework, clients may maintain their funds in a specific account with an IFSC Banking Unit, a bank in India, or a foreign jurisdiction, provided the Fund Management Entity is authorized to operate the account and can furnish transactional details to the regulator upon request. Stakeholders and the public were invited to submit their comments and suggestions on these proposed amendments by March 8, 2023.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T12:34:34+00:00"
@@ -2918,7 +2938,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f30e15f4&fileName=ifsca-fintech-incentive-scheme-2022_gazette-notification12092022060505.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The International Financial Services Centres Authority (FinTech Incentive) Scheme, 2022, effective from February 2, 2022, for an initial operational period of three years, provides financial grants ranging from 10 lakh to 75 lakh rupees to eligible domestic and foreign FinTech entities operating within the IFSC. The scheme covers various forms of financial assistance such as start-up, proof of concept, sandbox, green FinTech, accelerator, and listing support grants, subject to rigorous evaluation, milestone-based disbursements, and compliance conditions including a commitment not to deploy successful solutions in other jurisdictions for three years. Beneficiaries must incorporate an entity in the IFSC upon successfully completing their sandbox or accelerator programs and comply with regulatory requirements or face a simple interest penalty of 8 percent per annum for non-compliance.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T12:38:00+00:00"
@@ -3002,7 +3022,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=6b779629d8b45e05fb13e830ae5c6f3d&fileName=consultation-paper_07-02-202207022022063508.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The consultation paper proposes the IFSCA (Fund Management) Regulations, 2022 to establish a unified registration and comprehensive regulatory framework for fund management entities operating in International Financial Services Centres, covering retail schemes, alternative investment funds, portfolio management, exchange-traded funds, ESG strategies, family offices, and special situation funds. It applies to fund managers, investment trusts, and prospective market participants wishing to establish fund operations within an IFSC. Public comments on the draft regulations are invited by February 28, 2022, with the final rules slated to come into force on the thirtieth day following their official publication.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T12:38:27+00:00"
@@ -3122,7 +3142,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f3049e90&fileName=44-aif_nfe-notification_moci10092020105421.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "The Special Economic Zones (4th Amendment) Rules, 2019, exempt Alternative Investment Funds (AIFs) and Mutual Funds set up as units in an International Financial Services Centre (IFSC) from specific Net Foreign Exchange (NFE) restrictions regarding investor inflows, investments, and returns, while also providing a formula to combine the unit's NFE with its fund manager's. Additionally, the rules exempt IFSC Insurance Offices for certain premium incomes and related investments, subject to IRDAI guidelines. These amendments came into force immediately upon their publication in the Official Gazette on December 31, 2019.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-24T12:39:58+00:00"
@@ -3162,7 +3182,7 @@
       ],
       "download_url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f314c55a&fileName=2-not-55_2019-exemption_roi-for-investors-of-category-i-and-ii-aif-in-ifsc13062024082115.pdf",
       "first_seen": "2026-09-20T11:22:33+00:00",
-      "last_seen": "2026-11-05T19:57:07+00:00",
+      "last_seen": "2026-12-10T02:59:54+00:00",
       "summary": "This notification exempts eligible investors in Category I and Category II Alternative Investment Funds located in International Financial Services Centres (IFSCs) from the requirement to file an income tax return in India. The exemption applies specifically to non-residents without a Permanent Account Number (PAN) and foreign companies, provided their only Indian income arises from investments in such IFSC-based funds. The measure takes effect from the assessment year 2019-20 onwards.",
       "summary_model": "gemini/gemini-3.5-flash-lite",
       "summary_at": "2026-09-27T12:31:59+00:00"
